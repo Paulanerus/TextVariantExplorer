@@ -11,11 +11,11 @@ authors:
 repository-code: 'https://github.com/Paulanerus/TextVariantExplorer'
 url: 'https://paulee.dev/textvariantexplorer/'
 repository-artifact: >-
-  https://github.com/Paulanerus/TextVariantExplorer/releases/tag/v1.7.6
+  https://github.com/Paulanerus/TextVariantExplorer/releases/tag/v1.7.7
 abstract: >-
   A tool designed for the exploration, analysis, and
   comparison of textual data variants.
 license: GPL-3.0
-commit: a82c705
-version: 1.7.6
-date-released: '2026-10-30'
+commit: 8cf44ee
+version: 1.7.7
+date-released: '2026-12-07'
